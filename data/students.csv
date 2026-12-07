@@ -1,0 +1,3 @@
+student_id,name,class,english,mathematics,science,computer,social_science,total,percentage,grade,status
+101,rutu,be,89.0,78.0,90.0,67.0,90.0,414.0,82.8,A,PASS
+102,siddhi,10th,67.0,89.0,58.0,90.0,34.0,338.0,67.6,C,FAIL
